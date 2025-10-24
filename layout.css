@@ -1,0 +1,30 @@
+.mid {
+  display: grid;
+}
+.grid_1-1 {
+  display: grid;
+}
+.grid_1-1-1 {
+  display: grid;
+}
+.midother {
+  display: grid;
+}
+@media (min-width: 800px) {
+  .mid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .midother {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .grid_1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
